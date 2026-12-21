@@ -21,8 +21,8 @@
       <group targetFramework=".NETnanoFramework1.0">
         <dependency id="nanoFramework.CoreLibrary" version="2.0.0-preview.137" />
         <dependency id="nanoFramework.System.Collections" version="2.0.0-preview.36" />
-        <dependency id="nanoFramework.System.Net" version="2.0.0-preview.64" />
-        <dependency id="nanoFramework.System.Math" version="2.0.0-preview.42" />
+        <dependency id="nanoFramework.System.Net" version="2.0.0-preview.67" />
+        <dependency id="nanoFramework.System.Math" version="2.0.0-preview.47" />
       </group>
     </dependencies>
   </metadata>
